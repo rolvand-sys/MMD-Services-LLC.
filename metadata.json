@@ -1,0 +1,10 @@
+{
+  "name": "MMD Services LLC",
+  "description": "MMD Services LLC | Mulch, Maintain, Demo — Forestry Mulching, Underbrushing, Pepper Tree Eradication, Root Raking & Light Demolition in Sarasota & South Florida\nSarasota, FL 34234 · (941) 248-9690 · mmdservices18@gmail.com\nImproving Everyday · Established 2018 · 100% Recommended (24 Facebook Reviews) · Free Estimates",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

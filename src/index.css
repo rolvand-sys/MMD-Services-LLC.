@@ -1,0 +1,82 @@
+@import "tailwindcss";
+@source not "../docs";
+@source not "../dist";
+
+:root {
+  /* Primary: MMD Services Website Gold (#D1B419) + Balanced Forest Green */
+  --cv-primary: #D1B419;
+  --cv-primary-dark: #A88F10;
+  --cv-primary-ink: #72620E;
+
+  /* Secondary: MMD Website Green (#92C348) & Forest Green Balance */
+  --cv-green: #2F5D24;
+  --cv-green-dark: #23471B;
+  --cv-accent: #ECD660;
+  --cv-accent-light: #F7EDBB;
+  --cv-gray: #6B7062;
+  --cv-sage: #92C348;
+  --cv-sage-soft: #E6EEDB;
+  --cv-light-green: #92C348;
+
+  /* Dark Charcoal Surfaces (matches MMD logo background) */
+  --cv-dark-surface: #121410;
+  --cv-dark-card: #1E221B;
+
+  /* Clean Light Neutral Surfaces */
+  --cv-canvas: #F6F7F2;
+  --cv-surface: #FFFFFF;
+  --cv-border: #D8DAC9;
+  --cv-ink: #191C16;
+  --cv-muted: #4E5447;
+}
+
+@theme {
+  --font-display: "Oswald", Impact, "Arial Narrow", sans-serif;
+  --font-sans: "Merriweather", Georgia, Cambria, "Times New Roman", serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--cv-canvas);
+    color: var(--cv-ink);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    font-weight: 700;
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.wood-grain-band {
+  background-color: var(--cv-dark-surface);
+  background-image:
+    radial-gradient(ellipse at 14% 18%, rgba(209, 180, 25, 0.16) 0%, transparent 56%),
+    radial-gradient(ellipse at 86% 80%, rgba(146, 195, 72, 0.18) 0%, transparent 54%);
+}
+
+@keyframes voiceBar {
+  0%, 100% {
+    transform: scaleY(0.32);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@media print {
+  @page {
+    size: letter;
+    margin: 0.45in;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    color: #191C16 !important;
+  }
+}
