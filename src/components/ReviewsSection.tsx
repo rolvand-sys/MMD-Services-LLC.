@@ -17,17 +17,17 @@ export function ReviewsSection() {
   return (
     <section
       id="reviews"
-      className="wood-grain-band text-[#F6F7F2] py-16 sm:py-22 border-b border-[#D1B419]/30"
+      className="wood-grain-band text-[#F6F7F2] py-16 sm:py-22 border-b border-[#92C348]/35"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div className="max-w-2xl space-y-3">
-            <p className="text-xs sm:text-sm font-semibold text-[#92C348] uppercase tracking-wider font-display">
+            <p className="text-xs sm:text-sm font-semibold text-[#ECD660] uppercase tracking-wider font-display">
               {sec.kicker[language]}
             </p>
             <h2
-              className="font-display font-bold uppercase tracking-wide text-3xl sm:text-4xl lg:text-[2.9rem] text-[#ECD660] leading-[1.06]"
+              className="font-display font-bold uppercase tracking-wide text-3xl sm:text-4xl lg:text-[2.9rem] text-[#92C348] leading-[1.06]"
               style={{ textWrap: 'balance' }}
             >
               {sec.title[language]}
@@ -38,9 +38,9 @@ export function ReviewsSection() {
           </div>
 
           {hasReviews && cms.business.googleReviewCount > 0 && (
-            <div className="bg-[#1E221B] border border-[#D1B419]/50 rounded-xl px-5 py-4 flex items-center gap-4 shrink-0 self-start md:self-auto shadow-lg">
+            <div className="bg-[#1E221B] border border-[#92C348]/50 rounded-xl px-5 py-4 flex items-center gap-4 shrink-0 self-start md:self-auto shadow-lg">
               <div>
-                <p className="font-display font-bold text-3xl text-[#ECD660] leading-none tabular-nums">
+                <p className="font-display font-bold text-3xl text-[#92C348] leading-none tabular-nums">
                   100%
                 </p>
                 <div className="flex items-center gap-0.5 mt-1" aria-hidden="true">
@@ -61,7 +61,7 @@ export function ReviewsSection() {
                   {cms.business.googleReviewCount}{' '}
                   {language === 'es' ? 'Reseñas' : 'Reviews'}
                 </p>
-                <p className="text-[#92C348] mt-0.5">
+                <p className="text-[#ECD660] mt-0.5">
                   Sarasota · South FL
                 </p>
               </div>
@@ -87,7 +87,7 @@ export function ReviewsSection() {
               return (
                 <article
                   key={review.id}
-                  className="bg-[#1E221B] border border-white/12 hover:border-[#D1B419]/65 transition-colors rounded-xl p-6 flex flex-col justify-between gap-5 shadow-md"
+                  className="bg-[#1E221B] border border-white/12 hover:border-[#92C348]/70 transition-colors rounded-xl p-6 flex flex-col justify-between gap-5 shadow-md"
                 >
                   <div className="space-y-4">
                     <div className="flex items-center justify-between gap-2">
@@ -194,7 +194,7 @@ export function ReviewsSection() {
         )}
 
         {/* External Profile Links Bar */}
-        <div className="bg-[#1E221B] border border-[#D1B419]/35 rounded-xl p-5 sm:p-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+        <div className="bg-[#1E221B] border border-[#92C348]/35 rounded-xl p-5 sm:p-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
           <div className="space-y-1">
             <p className="text-sm font-semibold text-white">{sec.leaveReviewNote[language]}</p>
             <p className="text-sm text-[#F6F7F2]/85 leading-relaxed">
@@ -208,16 +208,16 @@ export function ReviewsSection() {
               href={MMD_GOOGLE_PROFILE_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-md bg-[#D1B419] hover:bg-[#ECD660] text-[#121410] px-3.5 py-2 text-xs font-bold transition-colors whitespace-nowrap"
+              className="inline-flex items-center gap-1.5 rounded-md bg-[#2F5D24] hover:bg-[#23471B] border border-[#92C348]/60 text-white px-3.5 py-2 text-xs font-bold transition-colors whitespace-nowrap"
             >
               <span>Google Business</span>
-              <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+              <ExternalLink className="w-3.5 h-3.5 text-[#ECD660] shrink-0" aria-hidden="true" />
             </a>
             <a
               href={MMD_FACEBOOK_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-md border border-[#92C348]/50 hover:border-[#92C348] text-[#F6F7F2] hover:text-[#92C348] px-3.5 py-2 text-xs font-semibold transition-colors whitespace-nowrap"
+              className="inline-flex items-center gap-1.5 rounded-md border border-[#D1B419]/60 hover:border-[#ECD660] text-[#ECD660] hover:text-white px-3.5 py-2 text-xs font-semibold transition-colors whitespace-nowrap"
             >
               <span>Facebook</span>
               <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />

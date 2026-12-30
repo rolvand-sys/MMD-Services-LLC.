@@ -176,7 +176,7 @@ export function CallDispatchModal() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
                 <a
                   href={biz.phoneHref}
-                  className="inline-flex items-center justify-center gap-2 bg-[var(--cv-primary)] hover:bg-[var(--cv-primary-dark)] text-[#121410] font-bold text-xs sm:text-sm px-3.5 py-2.5 rounded-md transition-colors whitespace-nowrap"
+                  className="inline-flex items-center justify-center gap-2 bg-[var(--cv-primary)] hover:bg-[var(--cv-primary-dark)] text-white font-bold text-xs sm:text-sm px-3.5 py-2.5 rounded-md transition-colors whitespace-nowrap"
                 >
                   <Phone className="w-4 h-4 shrink-0" aria-hidden="true" />
                   <span>{copy.dialNow}</span>
@@ -278,7 +278,7 @@ export function CallDispatchModal() {
 
               <button
                 type="submit"
-                className="w-full bg-[var(--cv-primary)] hover:bg-[var(--cv-primary-dark)] text-[#121410] font-bold text-xs sm:text-sm py-2.5 px-4 rounded-md transition-colors cursor-pointer"
+                className="w-full bg-[var(--cv-primary)] hover:bg-[var(--cv-primary-dark)] text-white font-bold text-xs sm:text-sm py-2.5 px-4 rounded-md transition-colors cursor-pointer"
               >
                 {copy.requestCallback}
               </button>

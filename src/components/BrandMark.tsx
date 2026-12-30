@@ -13,8 +13,8 @@ export function BrandMark({ size = 'md', variant = 'dark' }: BrandMarkProps) {
 
   const bg =
     variant === 'light'
-      ? 'bg-[#121410] border-[#D1B419] text-[#ECD660]'
-      : 'bg-[#1E221B] border-[#D1B419]/75 text-[#ECD660]';
+      ? 'bg-[#121410] border-[#92C348] text-[#ECD660]'
+      : 'bg-[#1E221B] border-[#92C348]/80 text-[#ECD660]';
 
   return (
     <span

@@ -65,13 +65,13 @@ export function WorkGallery() {
             return (
               <article
                 key={photo.id}
-                className="group bg-white border border-[#D8DAC9] rounded-xl overflow-hidden flex flex-col shadow-sm hover:border-[#D1B419] transition-colors"
+                className="group bg-white border border-[#D8DAC9] rounded-xl overflow-hidden flex flex-col shadow-sm hover:border-[#92C348] transition-colors"
               >
                 <button
                   type="button"
                   onClick={() => setActiveIndex(index)}
                   aria-label={`${t.gallery.zoomLabel}: ${title}`}
-                  className={`relative aspect-[16/10] w-full overflow-hidden cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D1B419] ${
+                  className={`relative aspect-[16/10] w-full overflow-hidden cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2F5D24] ${
                     isTransparentGraphic
                       ? 'bg-white border-b border-[#D8DAC9]'
                       : 'bg-[#121410]'
@@ -80,7 +80,7 @@ export function WorkGallery() {
                   {isBroken ? (
                     <div className="w-full h-full flex flex-col items-center justify-center gap-2 text-[#F6F7F2] p-4 bg-[#121410]">
                       <BrandMark size="md" />
-                      <span className="text-xs font-medium text-[#92C348]">
+                      <span className="text-xs font-medium text-[#ECD660]">
                         {t.gallery.fallbackLabel}
                       </span>
                     </div>
@@ -145,12 +145,12 @@ export function WorkGallery() {
           onClick={() => setActiveIndex(null)}
         >
           <div
-            className="max-w-5xl w-full bg-[#1E221B] border border-[#D1B419]/45 rounded-xl overflow-hidden text-white shadow-2xl"
+            className="max-w-5xl w-full bg-[#1E221B] border border-[#92C348]/45 rounded-xl overflow-hidden text-white shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between gap-4 px-5 py-3.5 border-b border-white/12">
               <div className="min-w-0">
-                <p className="text-xs font-semibold text-[#ECD660] truncate">
+                <p className="text-xs font-semibold text-[#92C348] truncate">
                   {language === 'es' ? activePhoto.locationEs : activePhoto.locationEn}
                 </p>
                 <h3 className="font-display font-bold text-lg sm:text-xl truncate">
@@ -174,7 +174,7 @@ export function WorkGallery() {
               }`}
             >
               {brokenImages[activePhoto.id] || !activePhoto.url ? (
-                <div className="py-20 flex flex-col items-center gap-3 text-[#92C348]">
+                <div className="py-20 flex flex-col items-center gap-3 text-[#ECD660]">
                   <BrandMark size="lg" />
                   <span className="text-sm">{t.gallery.fallbackLabel}</span>
                 </div>
@@ -214,7 +214,7 @@ export function WorkGallery() {
 
             <div className="px-5 py-3.5 bg-[#121410] border-t border-white/12 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm text-[#F6F7F2]">
               <p>{language === 'es' ? activePhoto.captionEs : activePhoto.captionEn}</p>
-              <span className="font-mono text-xs text-[#ECD660] tabular-nums shrink-0">
+              <span className="font-mono text-xs text-[#92C348] tabular-nums shrink-0">
                 {activeIndex + 1} / {photos.length}
               </span>
             </div>

@@ -60,7 +60,7 @@ export function Footer({
   const hasEmail = Boolean(biz.email && biz.email.trim().length > 0);
 
   return (
-    <footer className="bg-[#121410] text-[#F6F7F2] border-t border-[#D1B419]/35">
+    <footer className="bg-[#121410] text-[#F6F7F2] border-t border-[#92C348]/40">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-28 sm:pb-28 space-y-10">
         {/* Top Row: Brand Identity, Base Location, Schedule & Service Area */}
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-white/12">
@@ -79,10 +79,10 @@ export function Footer({
               )}
             </div>
             <div>
-              <p className="font-display font-bold uppercase tracking-wide text-xl text-[#ECD660] leading-tight">
+              <p className="font-display font-bold uppercase tracking-wide text-xl text-[#92C348] leading-tight">
                 {biz.businessName}
               </p>
-              <p className="text-xs text-[#92C348] font-medium mt-0.5">
+              <p className="text-xs text-[#ECD660] font-medium mt-0.5">
                 {SERVICE_BASE_TAG}
               </p>
             </div>
@@ -92,7 +92,7 @@ export function Footer({
           </div>
 
           <div className="md:col-span-3 space-y-3">
-            <p className="text-xs font-semibold uppercase tracking-wider text-[#ECD660] font-display">
+            <p className="text-xs font-semibold uppercase tracking-wider text-[#92C348] font-display">
               {t.footer.contactTitle}
             </p>
             <ul className="space-y-2.5 text-sm text-[#F6F7F2]">
@@ -104,9 +104,9 @@ export function Footer({
                       e.preventDefault();
                       openCallModal();
                     }}
-                    className="inline-flex items-center gap-2 hover:text-[#ECD660] transition-colors font-mono tabular-nums"
+                    className="inline-flex items-center gap-2 hover:text-[#92C348] transition-colors font-mono tabular-nums"
                   >
-                    <Phone className="w-4 h-4 text-[#D1B419] shrink-0" aria-hidden="true" />
+                    <Phone className="w-4 h-4 text-[#92C348] shrink-0" aria-hidden="true" />
                     <span>{biz.phone}</span>
                   </a>
                 </li>
@@ -116,16 +116,16 @@ export function Footer({
                 <li>
                   <a
                     href={`mailto:${biz.email}`}
-                    className="inline-flex items-center gap-2 hover:text-[#ECD660] transition-colors break-all text-xs sm:text-sm"
+                    className="inline-flex items-center gap-2 hover:text-[#92C348] transition-colors break-all text-xs sm:text-sm"
                   >
-                    <Mail className="w-4 h-4 text-[#92C348] shrink-0" aria-hidden="true" />
+                    <Mail className="w-4 h-4 text-[#ECD660] shrink-0" aria-hidden="true" />
                     <span>{biz.email}</span>
                   </a>
                 </li>
               )}
 
               <li className="flex items-start gap-2 text-[#F6F7F2]/85 text-xs sm:text-sm">
-                <MapPin className="w-4 h-4 text-[#D1B419] shrink-0 mt-0.5" aria-hidden="true" />
+                <MapPin className="w-4 h-4 text-[#92C348] shrink-0 mt-0.5" aria-hidden="true" />
                 <span>4306 Chestnut Ave, Sarasota, FL 34234</span>
               </li>
 
@@ -144,12 +144,12 @@ export function Footer({
           </div>
 
           <div className="md:col-span-3 space-y-3">
-            <p className="text-xs font-semibold uppercase tracking-wider text-[#ECD660] font-display">
+            <p className="text-xs font-semibold uppercase tracking-wider text-[#92C348] font-display">
               {t.footer.hoursTitle}
             </p>
             <div className="flex items-start gap-2 text-sm text-[#F6F7F2]/90">
               <Clock
-                className="w-4 h-4 text-[#92C348] shrink-0 mt-0.5"
+                className="w-4 h-4 text-[#ECD660] shrink-0 mt-0.5"
                 aria-hidden="true"
               />
               <div>
@@ -167,7 +167,7 @@ export function Footer({
                 href={MMD_GOOGLE_PROFILE_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 font-semibold text-[#ECD660] hover:text-white transition-colors"
+                className="inline-flex items-center gap-1 font-semibold text-[#92C348] hover:text-white transition-colors"
               >
                 <span>Google Business</span>
                 <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
@@ -179,7 +179,7 @@ export function Footer({
                 href={MMD_FACEBOOK_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 font-semibold text-[#92C348] hover:text-white transition-colors"
+                className="inline-flex items-center gap-1 font-semibold text-[#ECD660] hover:text-white transition-colors"
               >
                 <span>Facebook</span>
                 <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
@@ -188,7 +188,7 @@ export function Footer({
           </div>
 
           <div className="md:col-span-2 space-y-3">
-            <p className="text-xs font-semibold uppercase tracking-wider text-[#ECD660] font-display">
+            <p className="text-xs font-semibold uppercase tracking-wider text-[#92C348] font-display">
               {t.footer.navigationTitle}
             </p>
             <ul className="space-y-2 text-sm text-[#F6F7F2]/85">
@@ -222,10 +222,10 @@ export function Footer({
         </div>
 
         {/* Service Coverage Card */}
-        <div className="bg-[#1E221B] border border-[#D1B419]/35 rounded-xl overflow-hidden shadow-lg">
+        <div className="bg-[#1E221B] border border-[#92C348]/40 rounded-xl overflow-hidden shadow-lg">
           <div className="px-4 sm:px-5 py-3 border-b border-white/12 flex flex-wrap items-center justify-between gap-3">
             <div className="flex items-center gap-2 text-xs font-semibold text-white">
-              <MapPin className="w-4 h-4 text-[#D1B419]" aria-hidden="true" />
+              <MapPin className="w-4 h-4 text-[#92C348]" aria-hidden="true" />
               <span>
                 {t.footer.serviceAreaTitle} · Sarasota, Bradenton &amp; South Florida
               </span>
@@ -235,16 +235,16 @@ export function Footer({
                 href={MMD_GOOGLE_PROFILE_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-md bg-[#D1B419] hover:bg-[#ECD660] text-[#121410] px-3 py-1.5 text-xs font-bold transition-colors"
+                className="inline-flex items-center gap-1.5 rounded-md bg-[#2F5D24] hover:bg-[#23471B] border border-[#92C348]/60 text-white px-3 py-1.5 text-xs font-bold transition-colors"
               >
                 <span>{language === 'es' ? 'Ver Perfil Google' : 'Google Business Profile'}</span>
-                <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                <ExternalLink className="w-3.5 h-3.5 text-[#ECD660] shrink-0" aria-hidden="true" />
               </a>
               <a
                 href={MMD_FACEBOOK_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-md border border-[#92C348]/45 hover:border-[#92C348] text-[#F6F7F2] hover:text-[#92C348] px-3 py-1.5 text-xs font-semibold transition-colors"
+                className="inline-flex items-center gap-1.5 rounded-md border border-[#D1B419]/60 hover:border-[#ECD660] text-[#ECD660] hover:text-white px-3 py-1.5 text-xs font-semibold transition-colors"
               >
                 <span>{language === 'es' ? 'Visitar Facebook' : 'Visit Facebook'}</span>
                 <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />

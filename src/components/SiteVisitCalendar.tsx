@@ -455,7 +455,7 @@ export function SiteVisitCalendar({ onOpenOwnerDashboard }: SiteVisitCalendarPro
                     type="button"
                     onClick={() => void fetchAvailability()}
                     aria-label="Refresh availability"
-                    className="w-9 h-9 rounded-md bg-white border border-[#D8DAC9] hover:border-[#D1B419] text-[#4E5447] hover:text-[#191C16] flex items-center justify-center transition-colors cursor-pointer"
+                    className="w-9 h-9 rounded-md bg-white border border-[#D8DAC9] hover:border-[#92C348] text-[#4E5447] hover:text-[#191C16] flex items-center justify-center transition-colors cursor-pointer"
                   >
                     <RefreshCw className={`w-4 h-4 ${loading ? 'animate-spin' : ''}`} />
                   </button>
@@ -464,7 +464,7 @@ export function SiteVisitCalendar({ onOpenOwnerDashboard }: SiteVisitCalendarPro
                     disabled={monthOffset <= 0}
                     onClick={() => setMonthOffset((m) => Math.max(0, m - 1))}
                     aria-label="Previous month"
-                    className="w-9 h-9 rounded-md bg-white border border-[#D8DAC9] hover:border-[#D1B419] disabled:opacity-40 text-[#191C16] flex items-center justify-center transition-colors cursor-pointer"
+                    className="w-9 h-9 rounded-md bg-white border border-[#D8DAC9] hover:border-[#92C348] disabled:opacity-40 text-[#191C16] flex items-center justify-center transition-colors cursor-pointer"
                   >
                     <ChevronLeft className="w-4 h-4" />
                   </button>
@@ -473,7 +473,7 @@ export function SiteVisitCalendar({ onOpenOwnerDashboard }: SiteVisitCalendarPro
                     disabled={monthOffset >= 1}
                     onClick={() => setMonthOffset((m) => Math.min(1, m + 1))}
                     aria-label="Next month"
-                    className="w-9 h-9 rounded-md bg-white border border-[#D8DAC9] hover:border-[#D1B419] disabled:opacity-40 text-[#191C16] flex items-center justify-center transition-colors cursor-pointer"
+                    className="w-9 h-9 rounded-md bg-white border border-[#D8DAC9] hover:border-[#92C348] disabled:opacity-40 text-[#191C16] flex items-center justify-center transition-colors cursor-pointer"
                   >
                     <ChevronRight className="w-4 h-4" />
                   </button>
@@ -520,7 +520,7 @@ export function SiteVisitCalendar({ onOpenOwnerDashboard }: SiteVisitCalendarPro
                           ? 'bg-[#2F5D24] border-[#2F5D24] text-white cursor-pointer'
                           : isDisabled
                           ? 'bg-[#E5ECE7] border-[#D8DAC9] text-[#8D9A93] cursor-not-allowed'
-                          : 'bg-white border-[#D8DAC9] hover:border-[#D1B419] text-[#191C16] cursor-pointer'
+                          : 'bg-white border-[#D8DAC9] hover:border-[#92C348] text-[#191C16] cursor-pointer'
                       }`}
                     >
                       <span className="font-mono text-xs sm:text-sm font-bold tabular-nums leading-none">
@@ -580,7 +580,7 @@ export function SiteVisitCalendar({ onOpenOwnerDashboard }: SiteVisitCalendarPro
                             isChosen
                               ? 'bg-[#2F5D24] border-[#2F5D24] text-white cursor-pointer'
                               : isOpen
-                              ? 'bg-white border-[#D8DAC9] hover:border-[#D1B419] text-[#191C16] cursor-pointer'
+                              ? 'bg-white border-[#D8DAC9] hover:border-[#92C348] text-[#191C16] cursor-pointer'
                               : 'bg-[#E5ECE7] border-[#D8DAC9] text-[#8D9A93] line-through cursor-not-allowed'
                           }`}
                         >

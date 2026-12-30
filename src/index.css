@@ -3,20 +3,23 @@
 @source not "../dist";
 
 :root {
-  /* Primary: MMD Services Website Gold (#D1B419) + Balanced Forest Green */
-  --cv-primary: #D1B419;
-  --cv-primary-dark: #A88F10;
-  --cv-primary-ink: #72620E;
+  /* Primary: MMD Balanced Forest Green (#2F5D24) & Website Green (#92C348) */
+  --cv-primary: #2F5D24;
+  --cv-primary-dark: #23471B;
+  --cv-primary-ink: #23471B;
 
-  /* Secondary: MMD Website Green (#92C348) & Forest Green Balance */
+  /* Secondary: MMD Services Website & Logo Gold/Yellow (#D1B419 / #ECD660) */
+  --cv-gold: #D1B419;
+  --cv-gold-light: #ECD660;
+  --cv-gold-ink: #72620E;
   --cv-green: #2F5D24;
   --cv-green-dark: #23471B;
-  --cv-accent: #ECD660;
-  --cv-accent-light: #F7EDBB;
+  --cv-accent: #92C348;
+  --cv-accent-light: #E6EEDB;
   --cv-gray: #6B7062;
   --cv-sage: #92C348;
   --cv-sage-soft: #E6EEDB;
-  --cv-light-green: #92C348;
+  --cv-light-green: #ECD660;
 
   /* Dark Charcoal Surfaces (matches MMD logo background) */
   --cv-dark-surface: #121410;
@@ -56,8 +59,8 @@
 .wood-grain-band {
   background-color: var(--cv-dark-surface);
   background-image:
-    radial-gradient(ellipse at 14% 18%, rgba(209, 180, 25, 0.16) 0%, transparent 56%),
-    radial-gradient(ellipse at 86% 80%, rgba(146, 195, 72, 0.18) 0%, transparent 54%);
+    radial-gradient(ellipse at 14% 18%, rgba(146, 195, 72, 0.22) 0%, transparent 56%),
+    radial-gradient(ellipse at 86% 80%, rgba(209, 180, 25, 0.14) 0%, transparent 54%);
 }
 
 @keyframes voiceBar {

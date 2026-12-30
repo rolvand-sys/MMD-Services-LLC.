@@ -1774,7 +1774,7 @@ export function AiReceptionistWidget() {
         <button
           type="button"
           onClick={() => setIsOpen(true)}
-          className="inline-flex items-center gap-2.5 bg-[var(--cv-primary)] hover:bg-[var(--cv-primary-dark)] text-[#121410] border border-white/20 shadow-2xl pl-2 pr-4 py-1.5 sm:py-2 rounded-full transition-colors duration-150 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--cv-accent)]"
+          className="inline-flex items-center gap-2.5 bg-[var(--cv-primary)] hover:bg-[var(--cv-primary-dark)] text-white border border-white/20 shadow-2xl pl-2 pr-4 py-1.5 sm:py-2 rounded-full transition-colors duration-150 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--cv-accent)]"
         >
           {biz.assistantAvatarUrl ? (
             <img
@@ -1977,7 +1977,7 @@ export function AiReceptionistWidget() {
                         <a
                           href={getIcsDownloadUrl(msg.bookedAppointment.id, msg.bookedAppointment, biz)}
                           download={`site-visit-${msg.bookedAppointment.id}.ics`}
-                          className="inline-flex items-center gap-1.5 text-[11px] font-bold bg-[var(--cv-primary)] hover:bg-[var(--cv-primary-dark)] text-[#121410] px-2.5 py-1.5 rounded transition-colors"
+                          className="inline-flex items-center gap-1.5 text-[11px] font-bold bg-[var(--cv-primary)] hover:bg-[var(--cv-primary-dark)] text-white px-2.5 py-1.5 rounded transition-colors"
                         >
                           <Download className="w-3.5 h-3.5" aria-hidden="true" />
                           <span>{uiCopy.downloadIcsLabel}</span>
@@ -2062,7 +2062,7 @@ export function AiReceptionistWidget() {
                             e.preventDefault();
                             openCallModal();
                           }}
-                          className="inline-flex items-center gap-1.5 text-xs font-bold bg-[var(--cv-primary)] hover:bg-[var(--cv-primary-dark)] text-[#121410] px-3 py-1.5 rounded transition-colors"
+                          className="inline-flex items-center gap-1.5 text-xs font-bold bg-[var(--cv-primary)] hover:bg-[var(--cv-primary-dark)] text-white px-3 py-1.5 rounded transition-colors"
                         >
                           <Phone className="w-3.5 h-3.5" aria-hidden="true" />
                           <span>{uiCopy.callButton}</span>
@@ -2072,7 +2072,7 @@ export function AiReceptionistWidget() {
                           href={MMD_FACEBOOK_URL}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1.5 text-xs font-bold bg-[var(--cv-primary)] hover:bg-[var(--cv-primary-dark)] text-[#121410] px-3 py-1.5 rounded transition-colors"
+                          className="inline-flex items-center gap-1.5 text-xs font-bold bg-[var(--cv-primary)] hover:bg-[var(--cv-primary-dark)] text-white px-3 py-1.5 rounded transition-colors"
                         >
                           <span>{language === 'es' ? 'Abrir Facebook' : 'Message on Facebook'}</span>
                         </a>
@@ -2127,7 +2127,7 @@ export function AiReceptionistWidget() {
               title={isListening ? uiCopy.voiceStop : uiCopy.voiceStart}
               className={`w-10 h-10 rounded-md flex items-center justify-center shrink-0 transition-colors cursor-pointer ${
                 isListening
-                  ? 'bg-[var(--cv-primary)] text-[#121410]'
+                  ? 'bg-[var(--cv-primary)] text-white'
                   : 'bg-[#F6F7F2] hover:bg-[#E6EEDB] text-[#191C16] border border-[#D8DAC9] hover:border-[#2F5D24]/60'
               }`}
             >
@@ -2153,7 +2153,7 @@ export function AiReceptionistWidget() {
               type="submit"
               disabled={!inputText.trim()}
               aria-label={uiCopy.sendLabel}
-              className="w-10 h-10 rounded-md bg-[var(--cv-primary)] hover:bg-[var(--cv-primary-dark)] disabled:opacity-40 text-[#121410] flex items-center justify-center shrink-0 transition-colors cursor-pointer"
+              className="w-10 h-10 rounded-md bg-[var(--cv-primary)] hover:bg-[var(--cv-primary-dark)] disabled:opacity-40 text-white flex items-center justify-center shrink-0 transition-colors cursor-pointer"
             >
               <Send className="w-4 h-4" />
             </button>

@@ -80,14 +80,14 @@ export function ServicesSection({ onSelectService }: ServicesSectionProps) {
             return (
               <article
                 key={service.id}
-                className="group flex flex-col justify-between bg-[#F6F7F2] border border-[#D8DAC9] hover:border-[#D1B419] rounded-xl p-6 sm:p-7 transition-colors duration-150"
+                className="group flex flex-col justify-between bg-[#F6F7F2] border border-[#D8DAC9] hover:border-[#92C348] rounded-xl p-6 sm:p-7 transition-colors duration-150"
               >
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
                     <span className="font-mono text-xs font-semibold text-[#7F7F80] tabular-nums">
                       {service.number}
                     </span>
-                    <div className="w-10 h-10 rounded-lg bg-[#121410] text-[#ECD660] border border-[#D1B419]/40 flex items-center justify-center">
+                    <div className="w-10 h-10 rounded-lg bg-[#121410] text-[#92C348] border border-[#92C348]/40 flex items-center justify-center">
                       <Icon className="w-5 h-5" aria-hidden="true" />
                     </div>
                   </div>

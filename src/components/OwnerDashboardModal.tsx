@@ -850,7 +850,7 @@ export function OwnerDashboardModal({ isOpen, onClose }: OwnerDashboardModalProp
                       onClick={() => setFilterMode(f.id)}
                       className={`px-3 py-1.5 rounded-md text-xs font-semibold transition-colors cursor-pointer ${
                         filterMode === f.id
-                          ? 'bg-[var(--cv-primary)] text-[#121410]'
+                          ? 'bg-[var(--cv-primary)] text-white'
                           : 'bg-[var(--cv-dark-card)] text-neutral-300 hover:text-white border border-white/10'
                       }`}
                     >
@@ -900,7 +900,7 @@ export function OwnerDashboardModal({ isOpen, onClose }: OwnerDashboardModalProp
                                     ? 'bg-neutral-700 text-neutral-200'
                                     : apt.status === 'cancelled'
                                     ? 'bg-red-950/80 text-red-200'
-                                    : 'bg-[var(--cv-primary)] text-[#121410]'
+                                    : 'bg-[var(--cv-primary)] text-white'
                                 }`}
                               >
                                 {copy.statusLabels[apt.status]}
@@ -1100,7 +1100,7 @@ export function OwnerDashboardModal({ isOpen, onClose }: OwnerDashboardModalProp
                         onClick={() => setSelectedManageDate(dIso)}
                         className={`p-2.5 rounded-lg border text-left transition-colors cursor-pointer ${
                           isSelected
-                            ? 'bg-[var(--cv-primary)] border-[var(--cv-primary)] text-[#121410]'
+                            ? 'bg-[var(--cv-primary)] border-[var(--cv-primary)] text-white'
                             : isBlocked
                             ? 'bg-red-950/60 border-red-400/40 text-red-200'
                             : 'bg-[var(--cv-dark-card)] border-white/10 hover:border-white/30 text-neutral-200'

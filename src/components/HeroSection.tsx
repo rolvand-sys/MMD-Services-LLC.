@@ -60,7 +60,7 @@ export function HeroSection({ selectedServiceId }: HeroSectionProps) {
   return (
     <section
       id="top"
-      className="relative overflow-hidden border-b border-[#D1B419]/40 bg-[#121410] text-[#F6F7F2]"
+      className="relative overflow-hidden border-b border-[#92C348]/45 bg-[#121410] text-[#F6F7F2]"
     >
       {/* Background Hero Field Image (Real Published MMD Services CAT Track Loader Photo) */}
       <div className="absolute inset-0 pointer-events-none select-none">
@@ -73,7 +73,7 @@ export function HeroSection({ selectedServiceId }: HeroSectionProps) {
           />
         )}
         <div
-          className="absolute inset-0 bg-gradient-to-r from-[#0E100C]/94 via-[#121410]/80 to-[#2F5D24]/45"
+          className="absolute inset-0 bg-gradient-to-r from-[#0E100C]/94 via-[#121410]/78 to-[#2F5D24]/55"
           aria-hidden="true"
         />
       </div>
@@ -152,11 +152,11 @@ export function HeroSection({ selectedServiceId }: HeroSectionProps) {
 
             {/* HUGE Impactful Oswald H1 */}
             <div className="space-y-5">
-              <p className="font-display uppercase tracking-[0.14em] text-sm sm:text-base font-semibold text-[#92C348]">
+              <p className="font-display uppercase tracking-[0.14em] text-sm sm:text-base font-semibold text-[#ECD660]">
                 &ldquo;{language === 'es' ? 'Mejorando Cada Día' : 'Improving Everyday'}&rdquo; · MMD Services LLC
               </p>
               <h1
-                className="font-display font-bold uppercase tracking-[0.015em] leading-[0.96] text-[#ECD660] drop-shadow-sm"
+                className="font-display font-bold uppercase tracking-[0.015em] leading-[0.96] text-[#92C348] drop-shadow-sm"
                 style={{ fontSize: 'clamp(3.35rem, 7.2vw, 5.85rem)', textWrap: 'balance' }}
               >
                 {biz.primaryKeyword[language]}
@@ -170,18 +170,18 @@ export function HeroSection({ selectedServiceId }: HeroSectionProps) {
             <div className="flex flex-wrap items-center gap-3.5 pt-2">
               <a
                 href="#estimator"
-                className="inline-flex items-center gap-2 bg-[#D1B419] hover:bg-[#ECD660] border border-[#ECD660] text-[#121410] font-bold text-sm sm:text-base px-6 py-3.5 rounded-md transition-colors duration-150 shadow-lg whitespace-nowrap"
+                className="inline-flex items-center gap-2 bg-[#2F5D24] hover:bg-[#23471B] border border-[#92C348] text-white font-bold text-sm sm:text-base px-6 py-3.5 rounded-md transition-colors duration-150 shadow-lg whitespace-nowrap"
               >
                 <span>{heroCopy.ctaEstimate[language]}</span>
-                <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
+                <ArrowRight className="w-4 h-4 text-[#ECD660] shrink-0" aria-hidden="true" />
               </a>
 
               <a
                 href="#schedule"
-                className="inline-flex items-center gap-2 bg-[#2F5D24] hover:bg-[#23471B] border border-[#92C348]/60 text-white font-semibold text-sm sm:text-base px-5 py-3.5 rounded-md transition-colors duration-150 shadow-md whitespace-nowrap"
+                className="inline-flex items-center gap-2 bg-[#D1B419] hover:bg-[#ECD660] border border-[#ECD660] text-[#121410] font-bold text-sm sm:text-base px-5 py-3.5 rounded-md transition-colors duration-150 shadow-md whitespace-nowrap"
               >
                 <CalendarDays
-                  className="w-4 h-4 text-[#ECD660] shrink-0"
+                  className="w-4 h-4 shrink-0"
                   aria-hidden="true"
                 />
                 <span>{t.nav.schedule}</span>
@@ -194,10 +194,10 @@ export function HeroSection({ selectedServiceId }: HeroSectionProps) {
                     e.preventDefault();
                     openCallModal();
                   }}
-                  className="inline-flex items-center gap-2 border border-[#ECD660]/40 bg-[#1E221B]/85 hover:bg-[#1E221B] text-white font-semibold text-sm sm:text-base px-5 py-3.5 rounded-md transition-colors duration-150 whitespace-nowrap"
+                  className="inline-flex items-center gap-2 border border-[#92C348]/45 bg-[#1E221B]/85 hover:bg-[#1E221B] text-white font-semibold text-sm sm:text-base px-5 py-3.5 rounded-md transition-colors duration-150 whitespace-nowrap"
                 >
                   <PhoneCall
-                    className="w-4 h-4 text-[#92C348] shrink-0"
+                    className="w-4 h-4 text-[#ECD660] shrink-0"
                     aria-hidden="true"
                   />
                   <span>
@@ -210,10 +210,10 @@ export function HeroSection({ selectedServiceId }: HeroSectionProps) {
                   href={MMD_FACEBOOK_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 border border-[#ECD660]/40 bg-[#1E221B]/85 hover:bg-[#1E221B] text-white font-semibold text-sm sm:text-base px-5 py-3.5 rounded-md transition-colors duration-150 whitespace-nowrap"
+                  className="inline-flex items-center gap-2 border border-[#92C348]/45 bg-[#1E221B]/85 hover:bg-[#1E221B] text-white font-semibold text-sm sm:text-base px-5 py-3.5 rounded-md transition-colors duration-150 whitespace-nowrap"
                 >
                   <MessageSquare
-                    className="w-4 h-4 text-[#92C348] shrink-0"
+                    className="w-4 h-4 text-[#ECD660] shrink-0"
                     aria-hidden="true"
                   />
                   <span>Facebook</span>
@@ -223,7 +223,7 @@ export function HeroSection({ selectedServiceId }: HeroSectionProps) {
 
             {/* Service Coverage Bar */}
             <div className="pt-4 border-t border-white/20 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs sm:text-sm text-[#F6F7F2]/88">
-              <MapPin className="w-4 h-4 text-[#D1B419] shrink-0" aria-hidden="true" />
+              <MapPin className="w-4 h-4 text-[#92C348] shrink-0" aria-hidden="true" />
               <span className="font-semibold text-white">
                 {heroCopy.serviceAreaPrefix[language]}:
               </span>
@@ -233,13 +233,13 @@ export function HeroSection({ selectedServiceId }: HeroSectionProps) {
 
           {/* Right Column: Immediate On-Site Estimate Request Card */}
           <div id="site-visit-form" className="lg:col-span-5">
-            <div className="bg-[#181B15]/95 backdrop-blur-md border border-[#D1B419]/45 rounded-xl p-6 sm:p-7 shadow-2xl">
+            <div className="bg-[#181B15]/95 backdrop-blur-md border border-[#92C348]/45 rounded-xl p-6 sm:p-7 shadow-2xl">
               {submitted ? (
                 <div className="space-y-4 py-4">
                   <div className="inline-flex items-center justify-center w-11 h-11 rounded-lg bg-[#92C348]/20 text-[#92C348]">
                     <CheckCircle2 className="w-6 h-6" aria-hidden="true" />
                   </div>
-                  <h2 className="font-display font-bold uppercase text-2xl sm:text-3xl text-[#ECD660]">
+                  <h2 className="font-display font-bold uppercase text-2xl sm:text-3xl text-[#92C348]">
                     {t.hero.successTitle}
                   </h2>
                   <p className="text-sm text-[#F6F7F2]/90 leading-relaxed">
@@ -253,9 +253,9 @@ export function HeroSection({ selectedServiceId }: HeroSectionProps) {
                           e.preventDefault();
                           openCallModal();
                         }}
-                        className="inline-flex items-center gap-2 bg-[#D1B419] hover:bg-[#ECD660] text-[#121410] font-bold text-sm px-4 py-2.5 rounded-md transition-colors"
+                        className="inline-flex items-center gap-2 bg-[#2F5D24] hover:bg-[#23471B] border border-[#92C348]/60 text-white font-bold text-sm px-4 py-2.5 rounded-md transition-colors"
                       >
-                        <PhoneCall className="w-4 h-4 shrink-0" aria-hidden="true" />
+                        <PhoneCall className="w-4 h-4 text-[#ECD660] shrink-0" aria-hidden="true" />
                         <span className="font-mono tabular-nums">{biz.phone}</span>
                       </a>
                     ) : (
@@ -263,7 +263,7 @@ export function HeroSection({ selectedServiceId }: HeroSectionProps) {
                         href={MMD_FACEBOOK_URL}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-2 bg-[#D1B419] hover:bg-[#ECD660] text-[#121410] font-bold text-sm px-4 py-2.5 rounded-md transition-colors"
+                        className="inline-flex items-center gap-2 bg-[#2F5D24] hover:bg-[#23471B] border border-[#92C348]/60 text-white font-bold text-sm px-4 py-2.5 rounded-md transition-colors"
                       >
                         <span>Facebook</span>
                       </a>
@@ -276,7 +276,7 @@ export function HeroSection({ selectedServiceId }: HeroSectionProps) {
                         setPhone('');
                         setLocation('');
                       }}
-                      className="text-xs font-semibold text-[#92C348] hover:text-white underline underline-offset-4 cursor-pointer"
+                      className="text-xs font-semibold text-[#ECD660] hover:text-white underline underline-offset-4 cursor-pointer"
                     >
                       {t.hero.successReset}
                     </button>
@@ -285,7 +285,7 @@ export function HeroSection({ selectedServiceId }: HeroSectionProps) {
               ) : (
                 <form onSubmit={handleSubmit} noValidate className="space-y-4">
                   <div className="space-y-1.5">
-                    <h2 className="font-display font-bold uppercase tracking-wide text-2xl sm:text-[1.85rem] text-[#ECD660] leading-tight">
+                    <h2 className="font-display font-bold uppercase tracking-wide text-2xl sm:text-[1.85rem] text-[#92C348] leading-tight">
                       {heroCopy.formTitle[language]}
                     </h2>
                     <p className="text-xs sm:text-sm text-[#F6F7F2]/85 leading-relaxed">
@@ -317,7 +317,7 @@ export function HeroSection({ selectedServiceId }: HeroSectionProps) {
                         value={name}
                         onChange={(e) => setName(e.target.value)}
                         placeholder={t.hero.namePlaceholder}
-                        className="w-full bg-[#121410] border border-white/20 focus:border-[#D1B419] focus:outline-none rounded-md px-3.5 py-2.5 text-sm text-white placeholder:text-white/45"
+                        className="w-full bg-[#121410] border border-white/20 focus:border-[#92C348] focus:outline-none rounded-md px-3.5 py-2.5 text-sm text-white placeholder:text-white/45"
                       />
                     </div>
 
@@ -335,7 +335,7 @@ export function HeroSection({ selectedServiceId }: HeroSectionProps) {
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
                         placeholder={t.hero.phonePlaceholder}
-                        className="w-full bg-[#121410] border border-white/20 focus:border-[#D1B419] focus:outline-none rounded-md px-3.5 py-2.5 text-sm text-white font-mono placeholder:text-white/45"
+                        className="w-full bg-[#121410] border border-white/20 focus:border-[#92C348] focus:outline-none rounded-md px-3.5 py-2.5 text-sm text-white font-mono placeholder:text-white/45"
                       />
                     </div>
 
@@ -353,7 +353,7 @@ export function HeroSection({ selectedServiceId }: HeroSectionProps) {
                         value={location}
                         onChange={(e) => setLocation(e.target.value)}
                         placeholder={t.hero.locationPlaceholder}
-                        className="w-full bg-[#121410] border border-white/20 focus:border-[#D1B419] focus:outline-none rounded-md px-3.5 py-2.5 text-sm text-white placeholder:text-white/45"
+                        className="w-full bg-[#121410] border border-white/20 focus:border-[#92C348] focus:outline-none rounded-md px-3.5 py-2.5 text-sm text-white placeholder:text-white/45"
                       />
                     </div>
 
@@ -368,7 +368,7 @@ export function HeroSection({ selectedServiceId }: HeroSectionProps) {
                         id="hero-acreage"
                         value={acreage}
                         onChange={(e) => setAcreage(e.target.value)}
-                        className="w-full bg-[#121410] border border-white/20 focus:border-[#D1B419] focus:outline-none rounded-md px-3.5 py-2.5 text-sm text-white"
+                        className="w-full bg-[#121410] border border-white/20 focus:border-[#92C348] focus:outline-none rounded-md px-3.5 py-2.5 text-sm text-white"
                       >
                         {t.hero.acreageOptions.map((opt) => (
                           <option

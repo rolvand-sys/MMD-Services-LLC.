@@ -261,7 +261,7 @@ export function LotEstimator() {
                         type="button"
                         onClick={() => handleStepAcres(-0.25)}
                         aria-label={language === 'es' ? 'Restar 0.25 acres' : 'Decrease by 0.25 acres'}
-                        className="w-11 h-12 rounded-lg bg-white border border-[#D8DAC9] hover:border-[#D1B419] text-[#191C16] flex items-center justify-center transition-colors cursor-pointer shrink-0"
+                        className="w-11 h-12 rounded-lg bg-white border border-[#D8DAC9] hover:border-[#92C348] text-[#191C16] flex items-center justify-center transition-colors cursor-pointer shrink-0"
                       >
                         <Minus className="w-4 h-4" aria-hidden="true" />
                       </button>
@@ -293,7 +293,7 @@ export function LotEstimator() {
                         type="button"
                         onClick={() => handleStepAcres(0.25)}
                         aria-label={language === 'es' ? 'Sumar 0.25 acres' : 'Increase by 0.25 acres'}
-                        className="w-11 h-12 rounded-lg bg-white border border-[#D8DAC9] hover:border-[#D1B419] text-[#191C16] flex items-center justify-center transition-colors cursor-pointer shrink-0"
+                        className="w-11 h-12 rounded-lg bg-white border border-[#D8DAC9] hover:border-[#92C348] text-[#191C16] flex items-center justify-center transition-colors cursor-pointer shrink-0"
                       >
                         <Plus className="w-4 h-4" aria-hidden="true" />
                       </button>
@@ -359,7 +359,7 @@ export function LotEstimator() {
                         className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border text-xs font-semibold transition-colors duration-150 cursor-pointer whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2F5D24] ${
                           isPresetActive
                             ? 'bg-[#2F5D24] border-[#2F5D24] text-white'
-                            : 'bg-white border-[#D8DAC9] text-[#191C16] hover:border-[#D1B419]'
+                            : 'bg-white border-[#D8DAC9] text-[#191C16] hover:border-[#92C348]'
                         }`}
                       >
                         <span>{label}</span>
@@ -399,7 +399,7 @@ export function LotEstimator() {
                       className={`flex flex-col justify-between text-left p-4 rounded-lg border transition-colors duration-150 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2F5D24] ${
                         isSelected
                           ? 'bg-[#121410] border-[#121410] text-white'
-                          : 'bg-[#F6F7F2] border-[#D8DAC9] text-[#191C16] hover:border-[#D1B419]'
+                          : 'bg-[#F6F7F2] border-[#D8DAC9] text-[#191C16] hover:border-[#92C348]'
                       }`}
                     >
                       <div className="space-y-2.5">
@@ -474,7 +474,7 @@ export function LotEstimator() {
                         className={`w-full flex items-center justify-between gap-4 p-4 rounded-lg border text-left transition-colors duration-150 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2F5D24] ${
                           isChecked
                             ? 'bg-[#E6EEDB] border-[var(--cv-primary)] text-[#191C16]'
-                            : 'bg-[#F6F7F2] border-[#D8DAC9] text-[#191C16] hover:border-[#D1B419]'
+                            : 'bg-[#F6F7F2] border-[#D8DAC9] text-[#191C16] hover:border-[#92C348]'
                         }`}
                       >
                         <div className="flex items-start gap-3.5 min-w-0">

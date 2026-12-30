@@ -14,11 +14,11 @@ const CmsContext = createContext<CmsContextValue | null>(null);
 function applyThemeCssVariables(cms: SiteCmsData): void {
   if (typeof document === 'undefined') return;
   const root = document.documentElement;
-  root.style.setProperty('--cv-primary', cms.theme.primaryColor || '#D1B419');
-  root.style.setProperty('--cv-primary-dark', cms.theme.primaryDarkColor || '#A88F10');
-  root.style.setProperty('--cv-primary-ink', cms.theme.primaryDarkColor === '#A88F10' ? '#72620E' : (cms.theme.primaryDarkColor || '#72620E'));
-  root.style.setProperty('--cv-accent', cms.theme.accentColor || '#ECD660');
-  root.style.setProperty('--cv-light-green', cms.theme.lightGreenColor || '#92C348');
+  root.style.setProperty('--cv-primary', cms.theme.primaryColor || '#2F5D24');
+  root.style.setProperty('--cv-primary-dark', cms.theme.primaryDarkColor || '#23471B');
+  root.style.setProperty('--cv-primary-ink', cms.theme.primaryDarkColor || '#23471B');
+  root.style.setProperty('--cv-accent', cms.theme.accentColor || '#92C348');
+  root.style.setProperty('--cv-light-green', cms.theme.lightGreenColor || '#ECD660');
   root.style.setProperty('--cv-dark-surface', cms.theme.darkSurfaceColor || '#121410');
   root.style.setProperty('--cv-dark-card', cms.theme.darkCardColor || '#1E221B');
 }

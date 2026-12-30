@@ -3101,7 +3101,7 @@ export function AdminCmsDashboard({ onNavigatePublic }: AdminCmsDashboardProps) 
                         type="button"
                         disabled={saving}
                         onClick={() => void handleApplyPreset('starter-template')}
-                        className="inline-flex items-center gap-1.5 bg-[var(--cv-primary)] hover:bg-[var(--cv-primary-dark)] text-[#121410] text-xs font-bold px-3.5 py-2.5 rounded-md cursor-pointer"
+                        className="inline-flex items-center gap-1.5 bg-[var(--cv-primary)] hover:bg-[var(--cv-primary-dark)] text-white text-xs font-bold px-3.5 py-2.5 rounded-md cursor-pointer"
                       >
                         <Layers className="w-3.5 h-3.5" />
                         <span>
